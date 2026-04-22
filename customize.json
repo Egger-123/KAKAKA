@@ -1,0 +1,31 @@
+{
+  "greeting": "Helloo",
+  "name": "KAKA",
+  "greetingText": "I'm so glad i met the most beautiful you in the most beautiful years of my life",
+  "wishText": "may your youth last forever，may you never be sad。May you never grow old，and may u have eternal happiness。",
+  "imagePath": "img/kaka.png",
+  "text1": "Today is your bd!!! :D",
+  "textInChatBox": "My sincere wishess！！！Happy birthday……",
+  "sendButtonLabel": "send",
+  "text2": "I want to give u a suprise",
+  "text3": "I thought about it seriously for a lone time",
+  "text4": "I realized i want to do smth",
+  "text4Adjective": "special things",
+  "text5Entry": "because，",
+  "text5Content": "Because to me you are very special",
+  "smiley": ":)",
+  "bigTextPart1": "S",
+  "bigTextPart2": "O",
+  "wishHeading": "HAppy birthday!",
+  "outroText": "I hope you like this surprise!",
+  "replayText": "If u like it tell me!",
+  "outroSmiley": ":)",
+  "music": "./music/bgMusic.mp3",
+  "fonts": [
+    {
+      "name": "WU MEI YING",
+      "path": "https://fonts.googleapis.com/css?family=Ma+Shan+Zheng&display=swap"
+    }
+  ]
+}
+
